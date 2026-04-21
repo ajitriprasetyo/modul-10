@@ -22,8 +22,8 @@
   <h3>Disusun Oleh :</h3>
 
   <p>
-    <strong>Aji Tri Prasetyo</strong><br>
-    <strong>2311102064</strong><br>
+    <strong>Arvan Murbiyanto</strong><br>
+    <strong>2311102074</strong><br>
     <strong>S1 IF-11-04 </strong>
   </p>
 
@@ -89,8 +89,8 @@ Pada Tugas Modul 10 ini, dikembangkan aplikasi Tampilan Profil dengan AJAX yang 
 
 Aplikasi terdiri dari 2 file:
 
-1. `server-modul10.php` → File _server_ yang menyediakan data dalam format JSON
-2. `client-modul10.html` → File _client_ yang menampilkan UI dan mengambil data via AJAX
+1. `data.php` → File _server_ yang menyediakan data dalam format JSON
+2. `index.html` → File _client_ yang menampilkan UI dan mengambil data via AJAX
 
 ---
 
@@ -104,14 +104,10 @@ header('Content-Type: application/json');
 
 // Data sederhana (simulasi database)
 $data = [
-    ['nama' => 'AJI', 'pekerjaan' => 'Menganalisis Lawan', 'lokasi' => 'Purwokerto'],
-    ['nama' => 'MESSI', 'pekerjaan' => 'Passing ke Bambang Pamungkas', 'lokasi' => 'Argentina'],
-    ['nama' => 'BAMBANG PAMUNGKAS', 'pekerjaan' => 'Mencetak Goal', 'lokasi' => 'Jakarta']
+    ['nama' => 'Arvan', 'pekerjaan' => 'Web Developer', 'lokasi' => 'Tegal'],
+    ['nama' => 'Aji', 'pekerjaan' => 'Data Scientist', 'lokasi' => 'Baseh'],
+    ['nama' => 'Arnanda', 'pekerjaan' => 'Mobile Developer', 'lokasi' => 'Cilacap']
 ];
-
-// Ubah array menjadi JSON dan tampilkan
-echo json_encode($data);
-
 
 // Ubah array menjadi JSON dan tampilkan
 echo json_encode($data);
@@ -524,6 +520,7 @@ Bagian penting dari kode tersebut meliputi:
     </script>
   </body>
 </html>
+
 ```
 
 Bagian penting dari kode tersebut meliputi:
@@ -567,5 +564,3 @@ Setelah tombol diklik, halaman tidak _reload_ sama sekali. Data diambil dari ser
 Jika file `server-modul10.php` tidak ditemukan atau server error, ditampilkan pesan error berwarna merah dengan penjelasan solusi: "Gagal mengambil data. Pastikan file data.php ada di folder yang sama dan halaman dibuka melalui server lokal."
 
 ---
-#   m o d u l - 1 0  
- 

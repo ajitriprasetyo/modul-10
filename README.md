@@ -567,3 +567,5 @@ Setelah tombol diklik, halaman tidak _reload_ sama sekali. Data diambil dari ser
 Jika file `server-modul10.php` tidak ditemukan atau server error, ditampilkan pesan error berwarna merah dengan penjelasan solusi: "Gagal mengambil data. Pastikan file data.php ada di folder yang sama dan halaman dibuka melalui server lokal."
 
 ---
+#   m o d u l - 1 0  
+ 
